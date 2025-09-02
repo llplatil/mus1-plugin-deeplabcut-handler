@@ -1,0 +1,2 @@
+[mus1.plugins]
+DeepLabCutHandler = mus1_plugin_deeplabcut_handler.handler:DeepLabCutHandler

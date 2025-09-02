@@ -1,0 +1,27 @@
+Metadata-Version: 2.4
+Name: mus1-plugin-deeplabcut-handler
+Version: 0.1.0
+Summary: DeepLabCut handler plugin for MUS1
+Author: MUS1 Team
+License: MIT
+Project-URL: Homepage, https://github.com/llplatil/mus1-plugin-deeplabcut-handler
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: mus1>=0.0.0
+
+# mus1-plugin-deeplabcut-handler
+
+DeepLabCut handler plugin for MUS1 (public). Provides capability identifiers to load DLC CSV/H5 and expose tracking data.
+
+Install (dev):
+
+```bash
+pip install -e /path/to/mus1-plugin-deeplabcut-handler
+```
+
+Entry point:
+
+```toml
+[project.entry-points."mus1.plugins"]
+DeepLabCutHandler = "mus1_plugin_deeplabcut_handler.handler:DeepLabCutHandler"
+```

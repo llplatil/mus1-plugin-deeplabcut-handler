@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/mus1_plugin_deeplabcut_handler/handler.py
+src/mus1_plugin_deeplabcut_handler.egg-info/PKG-INFO
+src/mus1_plugin_deeplabcut_handler.egg-info/SOURCES.txt
+src/mus1_plugin_deeplabcut_handler.egg-info/dependency_links.txt
+src/mus1_plugin_deeplabcut_handler.egg-info/entry_points.txt
+src/mus1_plugin_deeplabcut_handler.egg-info/requires.txt
+src/mus1_plugin_deeplabcut_handler.egg-info/top_level.txt
